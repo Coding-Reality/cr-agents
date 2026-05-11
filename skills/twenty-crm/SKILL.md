@@ -1,3 +1,9 @@
+---
+name: twenty-crm
+description: Twenty CRM is the team's open-source CRM for managing contacts, companies, and deals.
+version: 1.0.0
+---
+
 # Skill: Twenty CRM
 
 Twenty CRM is the team's open-source CRM for managing contacts, companies, and deals.
